@@ -19,7 +19,9 @@ public class HomeCont {
     StringBuffer sb = new StringBuffer();
     sb.append("<h2>Git 테스트중...</h2>");
     sb.append("<h3>1차 수정</h3>");
-    sb.append("<h2>Git branch 테스트중 2...</h2>");
+    sb.append("<h3>2차 수정</h3>");
+    sb.append("<h3>3차 수정</h3>");
+
 
     return sb.toString();
   }
